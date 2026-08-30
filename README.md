@@ -1,3 +1,5 @@
+
+
 # Explainable Probabilistic Forecasting of Conflict-Related Fatalities
 
 _There were not that many peaceful years in our history. Let's at least forecast when the next unrest comes._
@@ -112,7 +114,7 @@ representations.
 
 There are two bash scripts available:
 
-- **data_preprocessing_pipeline.sh** - script for running all steps of the data preprocessing pipeline. Note that this
+- **scripts/data_preprocessing_pipeline_execution.sh** - script for running all steps of the data preprocessing pipeline. Note that this
   requires an R and Python environment set-up. The reason for this is that the pipeline uses some libraries exclusively
   available in R only.
 - **jupytext_sync.sh** - script to create a Jupyter model file and sync it with its Python representation.
